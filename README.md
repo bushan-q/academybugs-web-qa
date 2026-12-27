@@ -19,6 +19,8 @@ Manual testing and technical defect investigation on the [AcademyBugs demo store
 - [Technical investigation](devtools/technical-investigation.md): HTTP evidence, network measurements and limitations.
 - [Detailed recovery bug report](bug-reports/BUG-016.md): reproduction steps and observed behavior.
 
+- [Request blocking and payload analysis (Dec 27)](devtools/request-blocking-and-payload.md): scoped network failure, successful retry after unblocking, cart and login HTTP analysis on Automation Exercise.
+
 ## Limitations
 
 This is a learning project, not a commercial release assessment. The store intentionally contains defects. Most exploratory observations have not been re-executed or documented with complete reproduction details; classifications are preliminary. A progress screenshot displayed 11/25 recognized bugs at that point, and a later screenshot displayed a badge of 13; the defect register is a separate record of tester-reported observations. Exact browser version, complete cross-browser coverage, and original run logs were not recorded. Severity and priority proposals are illustrative, not stakeholder decisions.
